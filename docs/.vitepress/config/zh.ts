@@ -155,6 +155,12 @@ export const zh = defineConfig({
 
                     },
                 ]
+            },
+            {
+                text: '示例内容',
+                items: [
+                    { text: '水色的奥秘 - 授课内容', link: '/zh/oceanography' },
+                ]
             }
         ]
     }
